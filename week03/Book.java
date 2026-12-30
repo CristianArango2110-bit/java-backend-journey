@@ -26,14 +26,22 @@ public class Book {
             System.out.println("This book was not borrowed.");
         }
     }
+
     public String getTitle() {
         return title;
     }
+
     public String getAuthor() {
         return author;
     }
+
     public boolean isAvailable() {
         return available;
+    }
+
+    @Override
+    public String toString() {
+        return title + " by " + author;
     }
 
     public static void main(String[] args) {
